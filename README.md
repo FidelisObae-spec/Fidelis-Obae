@@ -9,7 +9,7 @@ I am an Information Communication Technology (ICT) professional and an ambitious
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
 | **Network Automation & IaC** | Ansible (Playbooks, Core Modules), YAML, Terraform (Learning) |
-| **Programming & Scripting** | Python (Automation & API Parsing), C++ (Systems Design), SQL |
+| **Programming & Scripting** | Python (Automation & API Parsing), SQL, JavaScript / TypeScript, HTML / CSS, C++ (Systems Design) |
 | **Infrastructure & OS** | Cisco IOS configuration, Enterprise Routing/Switching, Linux Systems |
 | **CI/CD & Version Control** | Git, GitHub Actions, Devops Toolchains |
 
